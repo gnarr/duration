@@ -42,10 +42,10 @@
   },
   "homepage": "https://github.com/gnarr/duration#readme",
   "devDependencies": {
-    "@types/jest": "^26.0.24",
+    "@types/jest": "^30.0.0",
     "@types/node": "^26.6.11",
     "coveralls": "^3.0.3",
-    "jest": "^24.8.0",
+    "jest": "^30.5.2",
     "ts-jest": "^24.0.2",
     "ts-node": "^10.8.0",
     "tslint": "^6.0.0",
